@@ -16,22 +16,23 @@
   <body>
     <header>
       <h1>A+ Kit Builder for KDP — Privacy Policy</h1>
-      <p>Effective date: December 9, 2026</p>
+      <p>Last updated: December 30, 2026</p>
       <p>A+ Kit Builder for KDP is published by <strong>Apps by Jackson, LLC</strong>. Contact: <a href="mailto:appsbyjackson@gmail.com">appsbyjackson@gmail.com</a>.</p>
     </header>
     <main>
       <h2>What A+ Kit Builder for KDP does</h2>
-      <p>A+ Kit Builder for KDP helps you design A+ Content kits for your KDP books: module graphics made from your cover and optional interior art, plus editable headlines, body copy and image alt text. You can download a kit as a ZIP, save kits on your device, and use guided or one-click fill on an open U.S. KDP A+ Content draft.</p>
+      <p>A+ Kit Builder for KDP helps you design A+ Content kits for your KDP books: module graphics made from your cover and optional interior art, plus editable headlines, body copy and image alt text. You can download a kit as a ZIP, save kits on your device, and use guided or one-click fill on an open U.S. KDP A+ Content draft. Optional Pro AI can draft copy, suggest a page plan, generate a background, or review a kit when you choose to use it.</p>
 
       <h2>What is stored locally</h2>
-      <p>Your kits, including the images and copy you enter, are stored only in your browser, in the extension’s local database (IndexedDB). Saved kits never leave your device unless you download the ZIP yourself.</p>
+      <p>Your kits, including the images and copy you enter, are stored only in your browser, in the extension’s local database (IndexedDB). Saved kits never leave your device unless you download the ZIP yourself or choose an optional AI action that sends the book text or kit content needed for that action.</p>
       <p>For Pro, the extension stores the following in Chrome’s extension storage (<code>chrome.storage.local</code>):</p>
       <ul>
         <li>Your Freemius license key</li>
         <li>The install identifier assigned by Freemius when you activate</li>
         <li>A randomly generated profile identifier for this Chrome profile</li>
+        <li>Your Google Gemini API key, if you add one for optional AI</li>
       </ul>
-      <p>To keep one builder tab per window and remember which KDP draft it is connected to, the extension also keeps tab identifiers in Chrome’s session storage, which is cleared when the browser session ends. The extension does not store your email address.</p>
+      <p>The Gemini key stays only in this Chrome profile. It is not synced, not written to logs, and not sent to Apps by Jackson, LLC. You can remove it from the Gemini key guide. To keep one builder tab per window and remember which KDP draft it is connected to, the extension also keeps tab identifiers in Chrome’s session storage, which is cleared when the browser session ends. The extension does not store your email address.</p>
 
       <h2>What is sent to Freemius</h2>
       <p>Pro uses license keys from Freemius. When you activate, check, or deactivate a license, the extension contacts <code>api.freemius.com</code> and sends:</p>
@@ -43,17 +44,21 @@
       </ul>
       <p>The license check sends the key in the request URL, as the Freemius API requires. No kit images, book details, copy, or KDP draft content are sent to Freemius.</p>
 
+      <h2>What is sent to Google Gemini</h2>
+      <p>AI features are optional and included with Pro. They stay unused unless you click an AI action. When you do, the extension sends the book text and kit content needed for that action directly to Google’s Gemini API (<code>generativelanguage.googleapis.com</code>) using the Gemini API key you pasted. That can include the blurb, genre, audience, module copy, and, for a background, a text prompt with palette colours. Google processes that request under your key and Google’s terms.</p>
+      <p>There is no Apps by Jackson server in that path. Apps by Jackson, LLC does not receive the Gemini key or the prompt, does not store AI request data, and does not run a proxy.</p>
+
       <h2>Purchases</h2>
       <p>The Get Pro button opens the Freemius checkout in a new tab. Purchases, payments, receipts and sales tax are handled by Freemius, which acts as Merchant of Record, under <a href="https://freemius.com/privacy/" target="_blank" rel="noopener">Freemius’s own privacy policy</a>. The extension does not see or store your payment details.</p>
 
       <h2>KDP pages</h2>
-      <p>On a KDP A+ Content draft, the extension only reads and fills the A+ editor fields when you click a button in the builder, such as Connect draft, Fill draft text, Fill selected text, Place image, or Fill Creative Assets alt text. It does not click KDP’s Save, Submit or Publish buttons. Kit content and draft content are not sent to Apps by Jackson, LLC or to any other server.</p>
+      <p>On a KDP A+ Content draft, the extension only reads and fills the A+ editor fields when you click a button in the builder, such as Connect draft, Fill draft text, Fill selected text, Place image, or Fill Creative Assets alt text. It does not click KDP’s Save, Submit or Publish buttons. Kit content and draft content are not sent to Apps by Jackson, LLC. Optional AI, if you use it, is described above and goes only to Google’s Gemini API under your own key.</p>
 
       <h2>Data sale, ads, tracking, and remote code</h2>
       <p>A+ Kit Builder for KDP does not sell data. There is no advertising, analytics, tracking, or fingerprinting in the extension. All of the extension’s code is included in the extension package; it does not load or run remote code.</p>
 
       <h2>Deleting your data</h2>
-      <p>You can deactivate Pro in the Pro access panel to remove the stored license from this Chrome profile. Uninstalling the extension normally removes its local storage, subject to Chrome’s behavior.</p>
+      <p>You can deactivate Pro in the Pro access panel to remove the stored license from this Chrome profile. You can remove a saved Gemini key from the Gemini key guide. Uninstalling the extension normally removes its local storage, subject to Chrome’s behavior.</p>
 
       <h2>Contact</h2>
       <p>Questions? Email <a href="mailto:appsbyjackson@gmail.com">appsbyjackson@gmail.com</a>.</p>
